@@ -1,5 +1,12 @@
 Welcome to the Codefolio wiki!
 
+[배포 링크](https://code-folio.vercel.app/)
+
+url 복사
+```url
+https://code-folio.vercel.app/
+```
+
 ```txt
 type(scope): title
 
