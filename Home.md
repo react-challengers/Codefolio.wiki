@@ -1,6 +1,8 @@
 Welcome to the Codefolio wiki!
 
-[배포 링크](https://code-folio.vercel.app/)
+[프로덕션 배포 링크](https://code-folio.vercel.app/)
+
+[개발 배포 링크](https://code-folio.vercel.app/)
 
 url 복사
 
