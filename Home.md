@@ -34,12 +34,14 @@ footer
 
 # 브랜치 작명
 
+/이후에는 캐밥 케이스로 작성합니다.
+
 - `main` → production level
 - `dev` → development level
 - `feat/OOOOO`
 - `refac/OOOOO`
 - `hotfix/#issuenum`
-- `doc/OOOOO` - [[README.md](http://readme.md/)](http://README.md) 수정용
+- `doc/OOOOO`
 
 ---
 
