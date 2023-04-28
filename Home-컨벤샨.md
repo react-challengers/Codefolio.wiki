@@ -2,7 +2,7 @@ Welcome to the Codefolio wiki!
 
 [프로덕션 배포 링크](https://code-folio.vercel.app/)
 
-[개발 배포 링크](https://code-folio.vercel.app/)
+[개발 배포 링크 목록](https://github.com/react-challengers/Codefolio/deployments/activity_log?environment=Preview)
 
 url 복사
 
