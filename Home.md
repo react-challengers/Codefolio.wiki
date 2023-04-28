@@ -30,6 +30,19 @@ footer
 - `test:` 테스트 코드 수정, 누락된 테스트를 추가할 때, 리팩토링 테스트 추가
 - `chore:` 빌드 업무 수정, 패키지 매니저 수정
 
+---
+
+# 브랜치 작명
+
+- `main` → production level
+- `dev` → development level
+- `feat/OOOOO`
+- `refac/OOOOO`
+- `hotfix/#issuenum`
+- `doc/OOOOO` - [[README.md](http://readme.md/)](http://README.md) 수정용
+
+---
+
 # 관련 링크
 
 [supabase](https://app.supabase.com/project/xxfgrnzupwpguxifhwsq)
