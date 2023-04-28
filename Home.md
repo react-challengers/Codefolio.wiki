@@ -39,7 +39,7 @@ footer
 - `main` → production level
 - `dev` → development level
 - `feat/OOOOO`
-- `refac/OOOOO`
+- `refactor/OOOOO`
 - `hotfix/#issuenum`
 - `doc/OOOOO`
 
