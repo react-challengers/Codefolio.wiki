@@ -15,7 +15,7 @@ https://code-folio.vercel.app/
 # commit convention
 
 ```txt
-type(scope): title
+type: title
 
 - body
 
