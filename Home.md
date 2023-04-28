@@ -34,7 +34,7 @@ footer
 
 # 브랜치 작명
 
-/이후에는 캐밥 케이스로 작성합니다.
+`/`이후에는 캐밥 케이스로 작성합니다.
 
 - `main` → production level
 - `dev` → development level
